@@ -1,6 +1,131 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lootr</title><style>body{margin:0;background:#100B2B;color:#EDEAF7;font:17px/1.6 -apple-system,system-ui,sans-serif}
-main{max-width:720px;margin:0 auto;padding:40px 20px 80px}
-h1{color:#F5B82E;font-size:2rem;line-height:1.2;letter-spacing:-.01em}h2{color:#F5B82E;margin-top:2em}h3{margin-top:1.5em}
-a{color:#F5B82E}strong{color:#fff}table{border-collapse:collapse;width:100%;font-size:.95rem;margin:1em 0}
-th,td{border:1px solid #3a2f6e;padding:8px;vertical-align:top;text-align:left}th{background:#2B1461}
-nav{margin-bottom:24px}nav a{margin-right:16px}</style></head><body><main><nav><a href="./">Lootr</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav><h1>Lootr</h1><p>Hide treasure at real places. Find what others hid, in AR.</p><p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a></p><p>Support: <a href="mailto:davidalvaradoc@icloud.com">davidalvaradoc@icloud.com</a></p></main></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lootr: hide treasure, find it in AR</title>
+<meta name="description" content="Hide a gold chest at a real spot in your town. Anyone nearby can walk up, lift their camera and open it. Free on iPhone.">
+<meta name="theme-color" content="#100B2B">
+<meta property="og:title" content="Lootr: hide treasure, find it in AR">
+<meta property="og:description" content="Hide a gold chest at a real spot. People nearby find it through their camera.">
+<meta property="og:image" content="https://davidandree.github.io/lootr/img/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="mark" href="./" aria-label="Lootr home">
+    <img src="img/icon-192.png" alt="" width="36" height="36">
+    <span>Lootr</span>
+  </a>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <h1 id="hero-title">Hide treasure.<br><span>Find it in AR.</span></h1>
+      <p class="lede">Leave a gold chest at a real spot in your town. Anyone nearby can walk up, lift their camera and open it.</p>
+      <!-- APPSTORE -->
+      <p class="cta"><span class="store" role="text">Coming soon to the App Store</span></p>
+      <p class="fine">Free on iPhone. No ads.</p>
+    </div>
+
+    <div class="fan" aria-label="Screens from a real hunt">
+      <figure class="print p1" tabindex="0">
+        <img src="img/map.webp" alt="Lootr map with a banner: Something's hidden near you. Clue: Look around. Find it." width="720" height="720" fetchpriority="high">
+        <figcaption>hidden near you!</figcaption>
+      </figure>
+      <figure class="print p2" tabindex="0">
+        <img src="img/meter.webp" alt="Hot and cold meter on a sidewalk reading: It's around here somewhere. Hot." width="720" height="720">
+        <figcaption>getting hotter…</figcaption>
+      </figure>
+      <figure class="print p3" tabindex="0">
+        <img src="img/leaders.webp" alt="Leaders tab, This week near you: SPIDERPIG124 27 points, Davo 10 points." width="720" height="720" loading="lazy">
+        <figcaption>top of the board</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="how" aria-labelledby="how-title">
+    <h2 id="how-title">How a hunt goes</h2>
+    <ol class="steps">
+      <li>
+        <div class="step-text">
+          <span class="n" aria-hidden="true">1</span>
+          <h3>Hide one</h3>
+          <p>Stand somewhere public, place a gold chest in AR, and leave a clue and a reward for whoever finds it.</p>
+        </div>
+        <figure class="print note" tabindex="0">
+          <div class="note-face" aria-label="Example clue card">
+            <p><span>Clue:</span> under the big oak, by the fountain</p>
+            <p><span>Reward:</span> you found it! treat yourself to ice cream</p>
+          </div>
+          <figcaption>leave a clue</figcaption>
+        </figure>
+      </li>
+      <li>
+        <div class="step-text">
+          <span class="n" aria-hidden="true">2</span>
+          <h3>Get close</h3>
+          <p>The map shows a fuzzy circle, never the exact spot. Walk into it and your phone buzzes.</p>
+        </div>
+        <figure class="print" tabindex="0">
+          <img src="img/map.webp" alt="Lootr map: a fuzzy chest circle and the banner Something's hidden near you." width="720" height="720" loading="lazy">
+          <figcaption>you're close!</figcaption>
+        </figure>
+      </li>
+      <li>
+        <div class="step-text">
+          <span class="n" aria-hidden="true">3</span>
+          <h3>Open it</h3>
+          <p>Lift your camera and turn slowly. The chest appears right where it was hidden. Tap to open it and score.</p>
+        </div>
+        <figure class="print" tabindex="0">
+          <img src="img/meter.webp" alt="Hot and cold meter reading Hot, guiding the last few steps." width="720" height="720" loading="lazy">
+          <figcaption>hot, hotter… found!</figcaption>
+        </figure>
+      </li>
+    </ol>
+  </section>
+
+  <section class="safe" aria-labelledby="safe-title">
+    <h2 id="safe-title">Play it safe</h2>
+    <ul class="rules">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Public places only. Never on private property or roads.</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M6.5 17.5l11-11"/></svg>Nobody sees where you are. Chests show as a circle, never a pin.</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M12 4v16" transform="rotate(45 12 12)"/></svg>No ads and no tracking.</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4h11l-2 4 2 4H6"/></svg>Report or block anyone in one tap. Every clue is filtered.</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>For players 13 and up.</li>
+    </ul>
+  </section>
+
+  <section class="close" aria-labelledby="close-title">
+    <div class="close-copy">
+      <h2 id="close-title">Your town has more hiding spots than you think.</h2>
+      <!-- APPSTORE-2 -->
+      <p class="cta"><span class="store" role="text">Coming soon to the App Store</span></p>
+    </div>
+    <figure class="print note blank" tabindex="0">
+      <div class="note-face" aria-label="An empty clue card waiting for your clue">
+        <p><span>Clue:</span> <i></i></p>
+        <p><span>Reward:</span> <i></i></p>
+      </div>
+      <figcaption>your turn</figcaption>
+    </figure>
+  </section>
+</main>
+
+<footer class="foot">
+  <nav aria-label="Legal and support">
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Use</a>
+    <a href="mailto:davidalvaradoc@icloud.com">Support</a>
+  </nav>
+  <p>© 2026 David Andree Alvarado Contreras</p>
+</footer>
+</body>
+</html>
