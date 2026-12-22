@@ -77,6 +77,16 @@ h1 span { color: var(--gold); }
 }
 a.store { text-decoration: none; transition: transform 160ms var(--ease-out); }
 a.store:active { transform: scale(0.97); }
+.cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.badge { display: inline-flex; border-radius: 12px; transition: transform 160ms var(--ease-out); }
+.badge img { display: block; height: 56px; width: auto; }
+.badge:active { transform: scale(0.97); }
+.badge:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.soon {
+  display: inline-flex; align-items: center; min-height: 56px; padding: 0 22px;
+  border-radius: 12px; border: 1.5px dashed rgba(201, 194, 230, 0.45);
+  color: var(--text-soft); font-weight: 700; font-size: 0.98rem;
+}
 .fine { margin: 12px 0 0; font-size: 0.94rem; color: var(--text-soft); }
 
 /* the fan of instant prints */
