@@ -14,7 +14,7 @@
 }
 
 :root {
-  --midnight: #100B2B;
+  --midnight: #080616;
   --purple: #2B1461;
   --gold: #F5B82E;
   --gold-dark: #C98A12;
@@ -35,7 +35,7 @@ body {
   margin: 0;
   min-height: 100vh;
   background:
-    radial-gradient(120% 60% at 85% 18%, rgba(43, 20, 97, 0.95), transparent 70%),
+    radial-gradient(90% 900px at 50% -80px, #4B24AC 0%, rgba(38, 20, 98, 0.85) 42%, transparent 100%) no-repeat,
     var(--midnight);
   color: var(--text);
   font: 400 1.0625rem/1.55 var(--sans);
@@ -155,7 +155,7 @@ section h2 {
   text-wrap: balance;
   color: #fff;
 }
-.how, .safe, .close { padding: clamp(64px, 12vw, 128px) var(--space) 0; }
+.how, .next, .safe, .close { padding: clamp(64px, 12vw, 128px) var(--space) 0; }
 .how { padding-top: clamp(32px, 6vw, 64px); }
 
 .steps { list-style: none; margin: 0; padding: 0; display: grid; gap: clamp(28px, 5vw, 44px); max-width: 66rem; }
@@ -184,6 +184,10 @@ section h2 {
 .rules { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; max-width: 40rem; }
 .rules li { display: grid; grid-template-columns: 28px 1fr; gap: 14px; align-items: start; color: var(--text); }
 .rules svg { width: 26px; height: 26px; fill: none; stroke: var(--gold); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; margin-top: 1px; }
+
+.rules b { color: #fff; }
+.next .rules { gap: 22px; }
+.next .print { position: relative; --r: 4deg; width: min(64vw, 300px); margin: 48px 0 0 14vw; }
 
 .close { padding-bottom: clamp(64px, 12vw, 120px); }
 .close h2 { max-width: 22ch; }
@@ -227,9 +231,10 @@ section h2 {
   .steps li:nth-child(even) .step-text { order: 2; }
   .steps li:nth-child(even) .print { order: 1; justify-self: end; }
   .steps .print, .steps li:nth-child(2) .print { width: 300px; margin-left: 0; }
-  .safe, .close { display: grid; grid-template-columns: minmax(0, 32rem) 1fr; column-gap: 6vw; align-items: center; }
-  .safe h2 { grid-column: 1; }
-  .safe .rules { grid-column: 1; }
+  .next, .safe, .close { display: grid; grid-template-columns: minmax(0, 32rem) 1fr; column-gap: 6vw; align-items: center; }
+  .next h2, .safe h2 { grid-column: 1; }
+  .next .rules, .safe .rules { grid-column: 1; }
+  .next .print { grid-column: 2; grid-row: 1 / span 2; justify-self: center; width: 320px; margin: 0; }
   .close .print { justify-self: center; width: 280px; margin-left: 0; }
 }
 @media (min-width: 1200px) {
