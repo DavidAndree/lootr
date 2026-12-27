@@ -13,6 +13,14 @@ Players hide a virtual gold chest at a real public spot, leave a clue and a rewa
 3. **Find it** in AR, or follow the hot/cold meter.
 4. **Open it** to earn points, and climb the weekly leaderboard near you.
 
+## New in 1.1
+
+- **Chest themes** you unlock by finding chests
+- **Prizes:** say what's inside, like a gift card or a local tip
+- **Profiles and badges**
+- **Notifications** when someone opens your chest, only if you turn them on
+- **Sign in with Google**, next to Sign in with Apple
+
 ## What's in this repo
 
 This repo hosts the Lootr website on GitHub Pages.
